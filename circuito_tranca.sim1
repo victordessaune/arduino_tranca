@@ -1,0 +1,43 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Subcircuit" CircId="Uno-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-272,-120" rotation="0" hflip="1" vflip="1" label="Uno-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega328-109" Frequency="16 MHz" Program="../../Documents/Arduino/tranca_eletronica/build/arduino.avr.uno/tranca_eletronica.ino.hex" Auto_Load="false" saveEepr="true" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="KeyPad" CircId="KeyPad-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-392,-80" rotation="0" hflip="1" vflip="1" label="KeyPad-2" idLabPos="-8,-16" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4" Cols="3" Key_Labels="123456789*0#" />
+
+<item itemtype="Hd44780" CircId="Hd44780-3" mainComp="false" Show_id="true" Show_Val="false" Pos="-96,-208" rotation="0" hflip="1" vflip="1" label="Hd44780-3" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="I2CToParallel" CircId="I2CToParallel-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-32,-148" rotation="-90" hflip="1" vflip="1" label="I2CToParallel-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Control_Code="41" Frequency="100 _kHz" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="I2CToParallel-4-out0" endpinid="Hd44780-3-PinRS" pointList="-56,-172,-80,-172,-80,-200" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="I2CToParallel-4-out7" endpinid="Hd44780-3-dataPin7" pointList="0,-172,0,-200" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="I2CToParallel-4-out6" endpinid="Hd44780-3-dataPin6" pointList="-8,-172,-8,-200" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="I2CToParallel-4-out5" endpinid="Hd44780-3-dataPin5" pointList="-16,-172,-16,-200" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="I2CToParallel-4-out1" endpinid="Hd44780-3-PinRW" pointList="-48,-172,-48,-184,-72,-184,-72,-200" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Uno-1-A5" endpinid="I2CToParallel-4-in1" pointList="-120,-104,-48,-104,-48,-124" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="Uno-1-A4" endpinid="I2CToParallel-4-in0" pointList="-120,-96,-56,-96,-56,-124" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="KeyPad-2-Pin0" endpinid="Uno-1-4" pointList="-344,-72,-264,-72" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="KeyPad-2-Pin1" endpinid="Uno-1-5" pointList="-344,-56,-312,-56,-312,-64,-264,-64" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="KeyPad-2-Pin2" endpinid="Uno-1-6" pointList="-344,-40,-304,-40,-304,-56,-264,-56" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="KeyPad-2-Pin3" endpinid="Uno-1-7" pointList="-344,-24,-296,-24,-296,-48,-264,-48" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="KeyPad-2-Pin4" endpinid="Uno-1-8" pointList="-392,-8,-392,0,-320,0,-320,-16,-288,-16,-288,-32,-264,-32" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="KeyPad-2-Pin5" endpinid="Uno-1-9" pointList="-376,-8,-376,8,-312,8,-312,-8,-280,-8,-280,-24,-264,-24" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="KeyPad-2-Pin6" endpinid="Uno-1-10" pointList="-360,-8,-360,16,-276,16,-276,-16,-264,-16" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="I2CToParallel-4-out2" endpinid="Hd44780-3-PinEn" pointList="-40,-172,-40,-188,-64,-188,-64,-200" />
+
+</circuit>
